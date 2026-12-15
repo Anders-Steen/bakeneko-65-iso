@@ -9,9 +9,9 @@ I want to make my own ISO version of the Bakenko 65%.
 - [X] 3D printed prototype tested
   - [X] Tested PCB that USB port work
   - [X] Tested PCB that switches work
-  - [] Tested Battery
-  - [] Tested Bluetooth
-- [] Test version 1 cnc-machined.
+  - [ ] Tested Battery
+  - [ ] Tested Bluetooth
+- [ ] Test version 1 cnc-machined.
 
 Version 1 is ordered and waiting for test.
 
