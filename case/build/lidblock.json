@@ -1,0 +1,78 @@
+{
+  "valid": true,
+  "solids": 1,
+  "cavity_corner_fill_mm3": 37.13,
+  "tab_extension_mm3": 1148.066,
+  "tab_extension_expected_mm3": 1148.066,
+  "cavity_diff_mm3": 0.0,
+  "missing_min_wall_mm3": 0.0,
+  "min_bottom_under_wells_mm": 2.042,
+  "floor_thickness_front_back_mm": [
+    3.75,
+    13.81
+  ],
+  "desk_bbox_mm": [
+    317.9,
+    110.6,
+    33.2
+  ],
+  "mass_6061_g": 1051,
+  "ok": true,
+  "tab_top_above_rim_mm": 7.024,
+  "usb_window_length_mm": 1.0,
+  "step_height_mm": 2.0,
+  "step_chamfer_mm": 0.3,
+  "usb_funnel": {
+    "axis_deg_above_desk": 6.0,
+    "reference": "back wall (keys plane)",
+    "mouth_mm": [
+      15.38,
+      9.88
+    ]
+  },
+  "usb_window_lip_mm": {
+    "probes": [
+      1.01,
+      1.01,
+      1.01,
+      1.01
+    ],
+    "min": 1.01
+  },
+  "wall_raise_mm": 5.024,
+  "keyboard_front_edge_mm": 20.3,
+  "rest_high_mm": 20.29,
+  "rest_low_mm": 14.72,
+  "lid_valid": true,
+  "lid_solids": 1,
+  "lid_case_overlap_mm3": 0.0,
+  "lid_keycap_overlap_mm3": 0.0,
+  "cover_case_overlap_mm3": 0.0,
+  "cover_keycap_overlap_mm3": 0.0,
+  "lid_mass_6061_g": 710,
+  "closed_bbox_mm": [
+    317.9,
+    110.6,
+    51.8
+  ],
+  "clearance_mm": {
+    "per_side": 0.12,
+    "top": 0.12
+  },
+  "rest_back_face_tilt_deg": 0.0,
+  "case_front_tilt_deg": -0.0,
+  "case_back_tilt_deg": 6.0,
+  "rest_to_case_gap_mm": 0.0,
+  "top_angle_deg": 9.0,
+  "case_cavity_bbox_mm": [
+    317.95,
+    110.03,
+    33.75
+  ],
+  "step_orientation": {
+    "case": "flat bottom on z=0 (desk frame; cavity axis tilted 6 deg about X)",
+    "case_cavity": "top face (step top) on z=0, cavity axis +Z, inner walls straight down; outer walls/bottom tilted 6 deg",
+    "lid": "flat underside (seam plane) on z=0",
+    "cover": "case frame"
+  }
+}

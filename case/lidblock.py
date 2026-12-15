@@ -4,7 +4,7 @@ Closed, case and lid form one flat-topped block with a diagonal seam at the typi
 Open, the lid is turned 180 deg and set in front of the keyboard as a 3 deg wrist rest, and its
 high edge never rises above the keyboard's front edge.
 
-Run (headless):  freecadcmd -c "exec(open('lidblock.py').read())"      (or ./build.sh, which also renders)
+Run (headless):  freecadcmd -c "exec(open('lidblock.py').read())"      (or ./build.sh)
 Input : bakekeko65case.FCStd next to this file (override with LIDBLOCK_BASE). Its cavity is never changed.
 Output: build/lidblock.FCStd (objects Case, Lid, LidRest, Cover), build/lidblock_{case,lid,cover}.step,
         build/lidblock.json (checks + key dimensions). Env LIDBLOCK_OUT overrides the output folder.
