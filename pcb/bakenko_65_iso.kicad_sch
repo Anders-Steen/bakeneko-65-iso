@@ -202,6 +202,215 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 2.54 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_ARM_SWD_TagConnect_TC2030"
+				(at 5.08 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Cortex Debug Connector ARM SWD JTAG"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*TC2030*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_0"
+				(pin power_in line
+					(at -2.54 10.16 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "SWDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "TMS" bidirectional line)
+				)
+				(pin open_collector line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "~{RESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "SWCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "TCK" output line)
+				)
+				(pin power_in line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -5.08 180)
+					(length 2.54)
+					(name "SWO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "TDO" input line)
+				)
+			)
+			(symbol "Conn_ARM_SWD_TagConnect_TC2030_0_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic_MountingPin:Conn_01x02_MountingPin"
 			(pin_names
 				(offset 1.016)
@@ -3044,6 +3253,121 @@
 				)
 			)
 			(symbol "GND_26_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GND_3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_3_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_3_1_1"
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
@@ -6153,6 +6477,18 @@
 		)
 		(uuid "876f4303-a241-46cd-8a4c-b0d39ce3b3d2")
 	)
+	(text "Debugger in"
+		(exclude_from_sim no)
+		(at 51.054 201.168 0)
+		(effects
+			(font
+				(size 3.302 3.302)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "8c196449-e073-44cd-8d2b-2ecebe375373")
+	)
 	(text "RF 50Ω"
 		(exclude_from_sim no)
 		(at 283.972 183.134 0)
@@ -6413,6 +6749,10 @@
 		(uuid "10897b22-70a7-4ffe-a939-efc0f9156cf6")
 	)
 	(no_connect
+		(at 77.47 227.33)
+		(uuid "1cec186e-705b-4ee6-97ac-4f0ca7c1a5e4")
+	)
+	(no_connect
 		(at 86.36 167.64)
 		(uuid "33f3e0b6-59f2-4419-9c87-5d0a36e2574f")
 	)
@@ -6479,14 +6819,6 @@
 	(no_connect
 		(at 182.88 245.11)
 		(uuid "c0699beb-2a0d-4761-bb28-67caefbfc681")
-	)
-	(no_connect
-		(at 248.92 257.81)
-		(uuid "d0157fb5-8d08-4ad1-b1fe-216da8df7e1d")
-	)
-	(no_connect
-		(at 248.92 260.35)
-		(uuid "d357f45f-3f9a-42bc-a3ec-c4d045c44f76")
 	)
 	(no_connect
 		(at 182.88 242.57)
@@ -8218,6 +8550,16 @@
 		)
 		(uuid "148c4091-87b2-4573-86f0-4b69b0840ea2")
 	)
+	(label "RESET"
+		(at 182.88 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16a82001-927e-4ea0-b128-ccebdf2de39b")
+	)
 	(label "USB_D-"
 		(at 378.46 46.99 180)
 		(effects
@@ -8258,6 +8600,16 @@
 		)
 		(uuid "59b54226-e10a-4331-8c40-623c175f419c")
 	)
+	(label "SWDCLK"
+		(at 77.47 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "652b2be0-0238-4181-9088-54b01078ee46")
+	)
 	(label "P0.14_~{READ_BAT}"
 		(at 182.88 181.61 180)
 		(effects
@@ -8268,15 +8620,15 @@
 		)
 		(uuid "74e34144-f9d5-4ece-81c3-6ff00c782ed3")
 	)
-	(label "RESET"
-		(at 182.88 191.77 180)
+	(label "SWDIO"
+		(at 77.47 224.79 0)
 		(effects
 			(font
-				(size 1.143 1.143)
+				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "8a68531d-0a4b-4ca0-b24d-931cee0340d6")
+		(uuid "85e9b2c1-a5ac-48d9-a191-10643eb21def")
 	)
 	(label "X2_P"
 		(at 176.53 135.89 0)
@@ -8298,7 +8650,7 @@
 			(justify right bottom)
 		)
 		(uuid "9ba64d53-9dab-43ac-a25b-84d2353b5ed7")
-		(property "Net Class" "usb_signal"
+		(property "Netclass" "usb_signal"
 			(at 172.72 111.6965 0)
 			(hide yes)
 			(show_name no)
@@ -8312,6 +8664,16 @@
 			)
 		)
 	)
+	(label "RESET"
+		(at 77.47 217.17 0)
+		(effects
+			(font
+				(size 1.143 1.143)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6f0a716-0f22-43c9-940d-121146f7fe9a")
+	)
 	(label "USB_D+"
 		(at 172.72 107.95 180)
 		(fields_autoplaced yes)
@@ -8322,7 +8684,7 @@
 			(justify right bottom)
 		)
 		(uuid "ac2acbe8-7f66-470e-9c36-1d6132ae3e30")
-		(property "Net Class" "usb_signal"
+		(property "Netclass" "usb_signal"
 			(at 172.72 109.1565 0)
 			(hide yes)
 			(show_name no)
@@ -8335,6 +8697,26 @@
 				(justify right)
 			)
 		)
+	)
+	(label "SWDIO"
+		(at 248.92 260.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac59a1c1-b2a5-4bc1-8d27-94ae02815888")
+	)
+	(label "SWDCLK"
+		(at 248.92 257.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c188f5df-916e-477c-9824-95952a4219b3")
 	)
 	(label "P0.14_~{READ_BAT}"
 		(at 120.65 158.75 0)
@@ -9491,6 +9873,85 @@
 		)
 	)
 	(symbol
+		(lib_name "GND_3")
+		(lib_id "power:GND")
+		(at 67.31 232.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1382f48d-89aa-4a1c-9271-b95be3d5a33e")
+		(property "Reference" "#PWR05"
+			(at 67.31 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+			(at 67.31 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27e27c01-5063-4eb9-a509-761f89c65616")
+		)
+		(instances
+			(project "bakenko_65_iso"
+				(path "/287514b3-fc8e-4781-96ec-6e4b29b57f7d"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 149.86 135.89 90)
 		(unit 1)
@@ -10135,6 +10596,100 @@
 			(project "bakenko_65_iso"
 				(path "/287514b3-fc8e-4781-96ec-6e4b29b57f7d"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_ARM_SWD_TagConnect_TC2030")
+		(at 69.85 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "406431d1-3382-45f2-bde1-8e15a1b8c549")
+		(property "Reference" "J3"
+			(at 63.5 220.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_ARM_SWD_TagConnect_TC2030"
+			(at 63.5 223.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+			(at 69.85 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf"
+			(at 69.85 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Tag-Connect ARM Cortex SWD JTAG connector, 6 pin"
+			(at 69.85 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13a8c3eb-8a45-4dde-87a1-38992f7e8355")
+		)
+		(pin "4"
+			(uuid "185a4b5e-decc-48e8-bbbe-89546dad91e8")
+		)
+		(pin "6"
+			(uuid "90095c97-e5c1-49dc-ad7a-7f940f1f53f8")
+		)
+		(pin "2"
+			(uuid "94d1066e-7537-4197-b01a-3c8b366434ce")
+		)
+		(pin "5"
+			(uuid "d37372ce-87df-42dd-bc36-fc1604b4aaa4")
+		)
+		(pin "3"
+			(uuid "3b449c72-755f-402b-b3a3-41f519ffcc1d")
+		)
+		(instances
+			(project "bakenko_65_iso"
+				(path "/287514b3-fc8e-4781-96ec-6e4b29b57f7d"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -14615,6 +15170,84 @@
 			(project "bakenko_65_iso"
 				(path "/287514b3-fc8e-4781-96ec-6e4b29b57f7d"
 					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 67.31 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efdc425e-23b3-4841-808e-2b46da518dea")
+		(property "Reference" "#PWR019"
+			(at 67.31 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 67.31 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 67.31 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c93d595-cf62-44b2-ba5b-80dd7f2660d8")
+		)
+		(instances
+			(project "bakenko_65_iso"
+				(path "/287514b3-fc8e-4781-96ec-6e4b29b57f7d"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
