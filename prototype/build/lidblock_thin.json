@@ -1,0 +1,56 @@
+{
+  "valid": true,
+  "solids": 1,
+  "cavity_corner_fill_mm3": 27.426,
+  "tab_extension_mm3": 326.898,
+  "tab_extension_expected_mm3": 326.898,
+  "cavity_diff_mm3": 0.0,
+  "min_bottom_under_wells_mm": 2.042,
+  "floor_thickness_front_back_mm": [
+    3.75,
+    13.81
+  ],
+  "desk_bbox_mm": [
+    313.8,
+    106.3,
+    27.2
+  ],
+  "mass_6061_g": 797,
+  "ok": true,
+  "bottom_shave_mm": 0.84,
+  "floor_under_deepest_feature_mm": 1.2,
+  "wall_mm": 4.0,
+  "lid_top_mm": 2.0,
+  "top_angle_deg": 9.0,
+  "lid_valid": true,
+  "lid_solids": 1,
+  "lid_case_overlap_mm3": 0.0,
+  "lid_keycap_overlap_mm3": 0.0,
+  "rest_case_overlap_mm3": 0.0,
+  "rest_high_mm": 23.23,
+  "keyboard_front_edge_mm": 15.47,
+  "case_volume_cm3": 295.1,
+  "lid_volume_cm3": 185.2,
+  "clearance_mm": {
+    "per_side": 0.25,
+    "top": 0.3
+  },
+  "print": {
+    "case": {
+      "print_size_mm": [
+        313.8,
+        106.3,
+        27.2
+      ],
+      "fits_bed": true
+    },
+    "lid": {
+      "print_size_mm": [
+        313.8,
+        105.3,
+        23.2
+      ],
+      "fits_bed": true
+    }
+  }
+}
